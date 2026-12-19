@@ -7,6 +7,10 @@ name = "twinkleeyes"
 version = "0.1.0"
 description = "Employee Sales Incentive Calculation and Business Reporting System"
 requires-python = ">=3.11"
+dependencies = [
+    "SQLAlchemy>=2.0,<3.0",
+    "pyodbc>=5.5,<6.0"
+]
 
 [project.optional-dependencies]
 dev = [
@@ -15,4 +19,3 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
