@@ -6,11 +6,11 @@ def create_db_engine() -> Engine:
     """Create a SQLAlchemy Engine for SQL Server using windows authentication."""
     connection_url = URL.create(
         "mssql+pyodbc",
-        host="LAPTOP-KMNH49L8\MSSQLSERVER02",
-        database="master",
+        host=r"LAPTOP-KMNH49L8\MSSQLSERVER02",
+        database="TwinkleEyes",
         query={
             "driver": "ODBC Driver 18 for SQL Server",
-            "Trusted_connection": "yes",
+            "Trusted_Connection": "yes",
             "TrustServerCertificate": "yes",
             "Encrypt": "yes",
         },
